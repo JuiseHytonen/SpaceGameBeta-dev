@@ -20,7 +20,7 @@
                 "dataCaching": true,
                 "compressionFormat": "Disabled",
                 "exceptionSupport": "ExplicitlyThrownExceptionsOnly",
-                "debugSymbolMode": "Off",
+                "debugSymbolMode": "Embedded",
                 "webAssembly2023": true,
                 "developmentBuild": false,
                 "codeOptimization": "DiskSizeLTO"
@@ -33,13 +33,13 @@
         }
     },
     "buildResult": {
-        "capturedAtUtc": "2026-11-20T21:51:45Z",
+        "capturedAtUtc": "2026-11-27T21:14:44Z",
         "result": "Succeeded",
         "totalSizeBytes": 0,
         "totalTimeSeconds": 0.0,
-        "totalWarnings": 70,
+        "totalWarnings": 6,
         "totalErrors": 0,
-        "guid": "5dde490895bb45c5906d8d4040271da7",
+        "guid": "0cf74a2e786d48baa046f6709e7ade95",
         "outputPath": ".",
         "outputPathKind": "buildOutputRelative",
         "outputPathRedacted": false,
