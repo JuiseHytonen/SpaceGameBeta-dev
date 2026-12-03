@@ -33,13 +33,13 @@
         }
     },
     "buildResult": {
-        "capturedAtUtc": "2026-11-29T10:13:15Z",
+        "capturedAtUtc": "2026-12-03T17:45:20Z",
         "result": "Succeeded",
         "totalSizeBytes": 0,
         "totalTimeSeconds": 0.0,
         "totalWarnings": 58,
         "totalErrors": 0,
-        "guid": "866027d7f9b04733b6291c690ad0325c",
+        "guid": "082528cb5579445cafd777a887d0771e",
         "outputPath": ".",
         "outputPathKind": "buildOutputRelative",
         "outputPathRedacted": false,
